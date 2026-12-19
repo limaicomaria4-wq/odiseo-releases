@@ -1,6 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
+  "versionCode": 6,
+  "versionName": "4.2",
   "apkUrl": "https://raw.githubusercontent.com/limaicomaria4-wq/odiseo-releases/main/odiseo-debug.apk",
-  "notas": "Botón de actualizaciones, volumen en llamada y altavoz fijo."
+  "sha256": "57d500de2beac6f701b188b0dc993c74905907c77a7c9c9feb0c55adab9cdffe",
+  "notas": "Actualizador seguro con verificación"
 }
