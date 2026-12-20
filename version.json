@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "4.3",
+  "versionCode": 8,
+  "versionName": "4.4",
   "apkUrl": "https://raw.githubusercontent.com/limaicomaria4-wq/odiseo-releases/main/odiseo-debug.apk",
-  "sha256": "5100ddc7c168119fa053bb1cc0a4d2cf652fb7cd8a9216bae86a7c4b62881254",
-  "notas": "Odiseo ahora abre aplicaciones por voz o texto y prepara mensajes de WhatsApp con confirmacion"
+  "sha256": "f220f1e1e82ce9ee2dbc064108ef2778ed0e783cbe069384a8f26f3bdcb7a2da",
+  "notas": "Nueva memoria permanente, menu de navegacion, voz en el chat escrito y tono mas natural"
 }
